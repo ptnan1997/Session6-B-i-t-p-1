@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+    text-align: center;
+}
+img{
+    vertical-align:middle;
+    border-radius:45px;
+}
+p{
+    font-size:small;
+    padding:30px;
+}
+header{
+    
+    background-color:rgb(137, 235, 238);
+    line-height: 40px;
+    padding:5px;
+}
+footer{
+    font-size: smaller;
+
+}
